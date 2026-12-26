@@ -6,7 +6,7 @@
 |---|---|
 | **Integrante** | Gleydson (trabalho individual) |
 | **Trilha** | Trilha de Desenvolvimento Mobile |
-| **Vídeo de apresentação** https://drive.google.com/file/d/1bMX3KSjH4dSGWhP6INWPiTcHaFB_SGEj/view?usp=sharing
+| **Vídeo de apresentação** | [Assistir no Google Drive](https://drive.google.com/file/d/1bMX3KSjH4dSGWhP6INWPiTcHaFB_SGEj/view?usp=sharing) |
 
 ## Sobre o projeto
 
@@ -80,8 +80,8 @@ gerenciador_financeiro/
 Pré-requisito: [Dart SDK](https://dart.dev/get-dart) 3.8 ou mais recente.
 
 ```bash
-git clone [URL DO SEU REPOSITÓRIO]
-cd gerenciador_financeiro
+git clone https://github.com/gleydson100/desafio-3-trilhas.git
+cd desafio-3-trilhas/gerenciador_financeiro
 dart pub get
 dart run
 ```
@@ -117,8 +117,6 @@ dart test
 ## Uso de Inteligência Artificial
 
 Usei o **Claude** (assistente de IA da Anthropic) como apoio neste projeto.
-
-- **Como a IA ajudou:** ## Uso de Inteligência Artificial
 
 A Inteligência Artificial foi utilizada estritamente como **ferramenta auxiliar** durante o desenvolvimento deste projeto, sem substituir a autoria ou o controle sobre o código.
 
